@@ -1,4 +1,6 @@
 # ijk video
+For this video: https://www.youtube.com/watch?v=pgXBWCnNHD0
+
 I recreated the ijk music video (only partially) in manim. After setting up the venv for uv, run
 ```
 manim -qh main.py -a
